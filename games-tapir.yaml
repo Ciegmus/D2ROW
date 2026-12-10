@@ -2,6 +2,9 @@ payload:
   # Destiny 2
   - PROCESS-NAME-REGEX,(?i).*destiny.*
 
+   # Marathon
+  - PROCESS-NAME-REGEX,(?i).*marathon.*
+
   # Wardogs
   - PROCESS-NAME-REGEX,(?i).*wardogs.*
 
